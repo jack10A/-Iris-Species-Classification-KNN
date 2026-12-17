@@ -39,6 +39,8 @@ The app reads `1) iris.csv` from the same folder (the filename is the one commit
 python "02_knn_iris_classifier.py"
 ```
 
+On the committed 80/20 split it prints **1.0000 at k = 3, 5, 9 and 11** and 0.9667 at k = 7. That is the number to be suspicious of: the test set is 30 flowers, so a single misclassified flower costs 3.3 points, and 1.0 here means the split happened to be easy, not that the model is perfect. The playground's 5-fold numbers are steadier for the same reason.
+
 ## What the numbers actually mean
 
 | Pair of measurements | 5-fold accuracy at k = 5 |
